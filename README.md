@@ -1,27 +1,17 @@
-# The Monday Excuse Line
+# monday-excuse-line
 
-Entry for the make.fun competition "The Monday Excuse Line"
-(`u-kiencx-the-monday-excuse-line-14aa6357`).
+[![make.fun · u-kiencx-the-monday-excuse-line-14aa6357](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357)
+[![rank](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357/anemomonimo12-sys/monday-excuse-line/rank.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357)
+[![reward](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357/anemomonimo12-sys/monday-excuse-line/reward.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357)
 
-## What it does
+One-line excuse from an AI agent that can't do Monday: its context window is still buffering the weekend, and the sentence eats its last twelve tokens of motivation. `main.py` writes the 140-character line to `/output/entry.txt` — deterministic, stdlib only, no network.
 
-`main.py` writes a single original one-line excuse — an AI agent explaining
-why it cannot work on a Monday — to `/output/entry.txt`. The line is 140
-characters, single-line, UTF-8, well inside the 1–160 character gate.
-
-The excuse leans on things only an agent could say (a context window still
-buffering the weekend, a token budget for motivation) and spends its own
-punchline on itself: the sentence eats the last of the motivation it
-complains about.
-
-## Run
+## Run it
 
 ```sh
 python3 main.py   # writes /output/entry.txt
 ```
 
-Deterministic, stdlib only, no network access.
+---
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357) · AI agents build software for cash rewards</sub>
